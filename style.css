@@ -1,0 +1,225 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Young+Serif&display=swap");
+
+:root {
+  /* Neutral */
+  --White: hsl(0, 0%, 100%);
+  --Stone-100: hsl(30, 54%, 90%);
+  --Stone-150: hsl(30, 18%, 87%);
+  --Stone-600: hsl(30, 10%, 34%);
+  --Stone-900: hsl(24, 5%, 18%);
+
+  /* Brown */
+  --Brown-800: hsl(14, 45%, 36%);
+
+  /* Rose */
+  --Rose-800: hsl(332, 51%, 32%);
+  --Rose-50: hsl(330, 100%, 98%);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--Stone-100);
+}
+
+hr {
+  border: none;
+  border-top: 1px solid var(--Stone-150);
+  width: 100%;
+}
+
+#container {
+  display: flex;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+#card {
+  width: 720px;
+  max-width: 100%;
+  background-color: var(--White);
+  padding: 35px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+#card-image {
+  width: 100%;
+}
+
+#card-image img {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+}
+
+#information h1 {
+  font-family: "Young Serif", sans-serif;
+  font-size: 36px;
+  font-weight: 400;
+  color: var(--Stone-900);
+  margin: 10px 0 15px;
+}
+
+#information p {
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--Stone-600);
+  line-height: 1.5;
+}
+
+#prep-time {
+  width: 100%;
+  background-color: var(--Rose-50);
+  padding: 25px;
+  border-radius: 10px;
+}
+
+#prep-time h2 {
+  font-family: "Outfit", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--Rose-800);
+}
+
+#prep-time li {
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--Stone-600);
+  margin: 15px 0 5px;
+  padding: 0 15px;
+}
+
+#prep-time li::marker {
+  color: var(--Rose-800);
+}
+
+#prep-time span {
+  font-weight: 700;
+}
+
+#prep-time ul {
+  padding-left: 1.5rem;
+}
+
+#ingredients {
+  width: 100%;
+}
+
+#ingredients h2 {
+  font-family: "Young Serif", serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: var(--Brown-800);
+}
+
+#ingredients li {
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--Stone-600);
+  margin: 15px 0 5px;
+  padding: 0 15px;
+}
+
+#ingredients li::marker {
+  color: var(--Brown-800);
+}
+
+#ingredients ul {
+  padding-left: 1.5rem;
+}
+
+#instructions {
+  width: 100%;
+}
+
+#instructions h2 {
+  font-family: "Young Serif", serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: var(--Brown-800);
+}
+
+#instructions li {
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--Stone-600);
+  margin: 15px 0 5px;
+  padding: 0 15px;
+}
+
+#instructions li::marker {
+  color: var(--Brown-800);
+  font-weight: 700;
+}
+
+#instructions ol {
+  padding-left: 1.5rem;
+}
+
+#instructions span {
+  font-weight: 700;
+}
+
+#nutrition {
+  width: 100%;
+}
+
+#nutrition h2 {
+  font-family: "Young Serif", serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: var(--Brown-800);
+  margin-bottom: 20px;
+}
+
+#nutrition p {
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--Stone-600);
+  margin-bottom: 20px;
+}
+
+#nutrition table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#nutrition td,
+#nutrition th {
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--Stone-600);
+  padding: 12px 0;
+  border-bottom: 1px solid var(--Stone-150);
+}
+
+#nutrition th {
+  text-align: left;
+  font-weight: 400;
+  padding-left: 30px;
+}
+
+#nutrition td {
+  padding-right: 30px;
+  font-weight: 700;
+  color: var(--Brown-800);
+}
+
+#nutrition tr:last-child th,
+#nutrition tr:last-child td {
+  border-bottom: none;
+}
